@@ -24,6 +24,8 @@ There are an additional advantage when authorisation is done this way, that is:
 4. User can be a Symbol, that is, the role of the user (:finance) instead of passing the user object itself.
 5. User can be an array of String or Symbol, to represent the multi-role, multi-access nature of the user.
 
+Any attempt to `can?` for any undefined subtarget and operation will return `false`, so does any attempt to object `cannot?` on which will only return `true` for any rule.
+
 Related/Recommended read:
 
 1. [User with multiple roles](https://github.com/saveav/bali/wiki/Subtarget-with-multiple-roles)
