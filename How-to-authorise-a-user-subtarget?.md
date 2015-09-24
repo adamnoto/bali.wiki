@@ -7,9 +7,11 @@ Contrary to other gems such as CanCan(Can) or Pundit, which put authorisation on
 In Bali, authorisation is done directly on the class/object itself:
 
 ```ruby
-My::Transaction.can?(user, :edit)
-@transaction.can?(:user, :print)
+My::Transaction.can?(user.roles, :edit)
+@transaction.can?(:finance_user, :print)
+transaction.can?("finance user", :print)
 transaction.can?(@user, :edit)
+transaction.can?(nil, :edit)
 ```
 
 Yes, basically, you do authorisation on the `Class` or the instance of that class. That is why a class or instance is called `target` whereby the user is `subtarget`.
@@ -21,3 +23,7 @@ There are an additional advantage when authorisation is done this way, that is:
 3. User can be a String, that is, the role of the user ("finance") instead of passing the user object.
 4. User can be a Symbol, that is, the role of the user (:finance) instead of passing the user object itself.
 5. User can be an array of String or Symbol, to represent the multi-role, multi-access nature of the user.
+
+Related/Recommended read:
+
+1. [User with multiple roles](https://github.com/saveav/bali/wiki/Subtarget-with-multiple-roles)
