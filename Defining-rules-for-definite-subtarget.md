@@ -55,3 +55,18 @@ There are four access verbs you can use to define a rule:
       can :update, :delete, :edit
     end
 ```
+
+## Defining for multiple subtargets
+
+It is possible for a rule to be defined for multiple subtargets at once:
+
+```ruby
+  Bali.map_rules do
+    rules_for My::Transaction do
+      # rules described bellow will affect both :general_user and :finance_user
+      describe :general_user, :finance_user do
+        can :update, :edit
+      end
+    end
+  end
+```
