@@ -35,6 +35,7 @@ end
 # Table of Contents
 
 1. [How to define rules?](https://github.com/saveav/bali/wiki/How-to-define-rules%3F)
+2. [How to authorise](https://github.com/saveav/bali/wiki/How-to-authorise-a-user-subtarget%3F)
 
 # Maintainers
 
