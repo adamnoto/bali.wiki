@@ -1,4 +1,8 @@
-In Bali, a subtarget can have multiple roles.
+In Bali, a subtarget is allowed to have multiple roles.
+
+A subtarget may have multiple roles. For instance, a user may have a role of `finance_user` and `general_user`. 
+
+A general user by itself cannot `delete`, or `cancel`. A `finance_user`, on the other hand, does can. But, if a subtarget has role of both `finance_user` and `general_user`, he/she can perform `delete` or `cancel` ([so far that the condition is met](https://github.com/saveav/bali/wiki/Defining-rule-with-if-unless-condition), if any).
 
 For example, he is given rights of "monitoring" and "finance".
 
@@ -7,24 +11,13 @@ adam = My::Employee.new
 adam.roles = [:monitoring, :finance]
 ```
 
-To authenticate him, just like usual:
+To authenticate `adam`, perform objector as usual:
 
 ```ruby
 txn = My::Transaction.last
 txn.can?(adam.roles, :edit)
 ```
 
-It is a bit ugly to see `adam.roles` as the subtarget, it would be better if the code above can be written as:
+That is, we can perform authorisation for multiple roles by passing array of roles to it.
 
-```ruby
-txn = My::Transaction.last
-txn.can?(adam, :edit)
-```
-
-Fortunately, Bali allows you to do that. With one condition, you specify it manually how Bali should deduct what are the fields/methods to be called when a `My::Employee` object is passed, by doing this:
-
-```ruby
-Bali.map_rules do
-  roles_for My::Employee, :admin_roles
-end
-```
+When there is conflicting role, role that is defined last will take precedence. Therefore, the ordering of role within the array does matter.
