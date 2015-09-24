@@ -64,7 +64,7 @@ There are two types of subtargets, that you should read:
 
 For further read:
 
-1. User with multiple roles.
+1. [User with multiple roles](https://github.com/saveav/bali/wiki/Subtarget-with-multiple-roles)
 
 ## Define the rules
 
