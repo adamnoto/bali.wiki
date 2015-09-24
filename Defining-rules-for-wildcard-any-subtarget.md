@@ -1,4 +1,4 @@
-Bali also support wildcard subtarget, in addition to definite subtargets.
+Bali also support wildcard subtarget, in addition to [definite subtargets](https://github.com/saveav/bali/wiki/Defining-rules-for-definite-subtarget).
 
 In this case, Bali provides `others` block. Rules defined within definite subtargets are given priority to its `others` counterpart, if any.
 
