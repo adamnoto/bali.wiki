@@ -35,6 +35,7 @@ end
 # Table of Contents
 
 1. [How to define rules?](https://github.com/saveav/bali/wiki/How-to-define-rules%3F)
+   - [Rules with condition](https://github.com/saveav/bali/wiki/Defining-rule-with-if-unless-condition)
    - [Defining rules for definite subtarget](https://github.com/saveav/bali/wiki/Defining-rules-for-definite-subtarget)
    - [Defining rules for any/wildcard subtargets](https://github.com/saveav/bali/wiki/Defining-rules-for-wildcard-any-subtarget)
 2. [How to do access authorisation?](https://github.com/saveav/bali/wiki/How-to-authorise-a-user-subtarget%3F)
