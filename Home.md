@@ -39,6 +39,7 @@ end
    - [Defining rules for any/wildcard subtargets](https://github.com/saveav/bali/wiki/Defining-rules-for-wildcard-any-subtarget)
 2. [How to do access authorisation?](https://github.com/saveav/bali/wiki/How-to-authorise-a-user-subtarget%3F)
    - [How to let Bali raises an error when an operation is unexpected?](https://github.com/saveav/bali/wiki/Raising-exception-when-subtarget-is-not-authorised)
+   - [Using subtarget instance, rather than symbol, for authorisation](https://github.com/saveav/bali/wiki/Using-subtarget-instance,-rather-than-symbol,-for-authorisation)
 3. [How if the user has more than one role?](https://github.com/saveav/bali/wiki/Subtarget-with-multiple-roles)
 
 # Maintainers
