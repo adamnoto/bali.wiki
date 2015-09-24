@@ -7,6 +7,31 @@ Expect this wiki to contain resources to get you started.
 Cheers,
 Bali maintainers
 
+# Assumptions
+
+Throughout this wiki, you will see a lot of `My::Transaction` which is a class with the following definition:
+
+```ruby
+class My::Transaction
+  attr_accessor :is_settled
+  attr_accessor :payment_channel
+
+  alias :is_settled? :is_settled
+end
+```
+
+And `My::Employee` with the following definition:
+
+```ruby
+class My::Employee
+  # working experience in the company
+  attr_accessor :exp_years
+
+  # role/roles of this employee
+  attr_accessor :roles
+end
+```
+
 # Table of Contents
 
 1. [How to define rules?](https://github.com/saveav/bali/wiki/How-to-define-rules%3F)
