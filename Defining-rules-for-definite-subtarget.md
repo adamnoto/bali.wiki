@@ -1,4 +1,4 @@
-As we learned from [the ways rules are defined](https://github.com/saveav/bali/wiki/How-to-define-rules%3F), rules can be defined within definite subtarget, or wildcard subtarget.
+As we learned from [the ways rules are defined](https://github.com/saveav/bali/wiki/How-to-define-rules%3F), rules can be defined within definite subtarget, or [wildcard subtarget](https://github.com/saveav/bali/wiki/Defining-rules-for-wildcard-any-subtarget).
 
 We will look at more detail on how to define rules for definite subtarget. But first, what is definite subtarget?
 
