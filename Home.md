@@ -35,6 +35,8 @@ end
 # Table of Contents
 
 1. [How to define rules?](https://github.com/saveav/bali/wiki/How-to-define-rules%3F)
+   - [Defining rules for definite subtarget](https://github.com/saveav/bali/wiki/Defining-rules-for-definite-subtarget)
+   - [Defining rules for any/wildcard subtargets](https://github.com/saveav/bali/wiki/Defining-rules-for-wildcard-any-subtarget)
 2. [How to do access authorisation?](https://github.com/saveav/bali/wiki/How-to-authorise-a-user-subtarget%3F)
 3. [How if the user has more than one role?](https://github.com/saveav/bali/wiki/Subtarget-with-multiple-roles)
 4. [How to let Bali raises an error when an operation is unexpected?](https://github.com/saveav/bali/wiki/Raising-exception-when-subtarget-is-not-authorised)
