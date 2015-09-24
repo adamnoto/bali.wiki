@@ -60,7 +60,7 @@ In the above example, `My::Transaction` is a target, and `finance` is the subtar
 There are two types of subtargets, that you should read:
 
 1. [Defining rules for definite subtarget](https://github.com/saveav/bali/wiki/Defining-rules-for-definite-subtarget)
-2. Defining rules for wildcard/any subtarget
+2. [Defining rules for wildcard/any subtarget](https://github.com/saveav/bali/wiki/Defining-rules-for-wildcard-any-subtarget)
 
 For further read:
 
