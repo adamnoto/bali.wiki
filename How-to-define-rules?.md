@@ -44,7 +44,7 @@ end
 
 ## Define the subtargets
 
-Code above will do nothing, as you should define subtargets for any objectors (`can?`, `cannot?`, `can!` and `cannot!`) to work. 
+In Bali, subtarget is a basically the user against which you would like to test whether he/she is authorised or not to do something, on your target.
 
 ```ruby
   Bali.map_rules do
@@ -55,14 +55,20 @@ Code above will do nothing, as you should define subtargets for any objectors (`
   end
 ```
 
+In the above example, `My::Transaction` is a target, and `finance` is the subtarget. User that has role/roles of finance, will subject to that code.
+
 There are two types of subtargets, that you should read:
 
 1. Defining rules for definite subtarget
 2. Defining rules for wildcard/any subtarget
 
+For further read:
+
+1. User with multiple roles.
+
 ## Define the rules
 
-There are four types of rules:
+There are four distinct types of rule:
 
 1. `can` indicate a subtarget is authorised to do something
 2. `cannot` indicate a subtarget is not authorised to do something, if rule is not defined, then user is not authorised by default.
