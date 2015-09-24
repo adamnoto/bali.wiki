@@ -16,7 +16,7 @@ txn.can?(adam.roles, :edit)
 
 It is a bit ugly to see `adam.roles` as the subtarget, it would be better if the code above can be written as:
 
-``ruby
+```ruby
 txn = My::Transaction.last
 txn.can?(adam, :edit)
 ```
