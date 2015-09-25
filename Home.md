@@ -45,6 +45,7 @@ end
    - [Rules with condition](https://github.com/saveav/bali/wiki/Defining-rule-with-if-unless-condition)
    - [Defining rules for definite subtarget](https://github.com/saveav/bali/wiki/Defining-rules-for-definite-subtarget)
    - [Defining rules for any/wildcard subtargets](https://github.com/saveav/bali/wiki/Defining-rules-for-wildcard-any-subtarget)
+   - [Inheriting rules from some other class](https://github.com/saveav/bali/wiki/Inheriting-rules)
 2. [How to do access authorisation?](https://github.com/saveav/bali/wiki/How-to-authorise-a-user-subtarget%3F)
    - [How to let Bali raises an error when an operation is unexpected?](https://github.com/saveav/bali/wiki/Raising-exception-when-subtarget-is-not-authorised)
    - [Using subtarget instance, rather than symbol, for authorisation](https://github.com/saveav/bali/wiki/Using-subtarget-instance,-rather-than-symbol,-for-authorisation)
