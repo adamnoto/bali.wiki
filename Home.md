@@ -20,6 +20,13 @@ class My::Transaction
 end
 ```
 
+Any `My::SecuredTransaction`, a subclass of `My::Transaction` with the following definition:
+
+```ruby
+class My::SecuredTransaction < My::Transaction
+end
+```
+
 And `My::Employee` with the following definition:
 
 ```ruby
