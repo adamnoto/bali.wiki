@@ -50,7 +50,7 @@ end
    - [How to let Bali raises an error when an operation is unexpected?](https://github.com/saveav/bali/wiki/Raising-exception-when-subtarget-is-not-authorised)
    - [Using subtarget instance, rather than symbol, for authorisation](https://github.com/saveav/bali/wiki/Using-subtarget-instance,-rather-than-symbol,-for-authorisation)
 3. [How if the user has more than one role?](https://github.com/saveav/bali/wiki/Subtarget-with-multiple-roles)
-4. [How to Print all defined rules](https://github.com/saveav/bali/wiki/Print-all-defined-rules)
+4. [How to pretty-print all defined rules](https://github.com/saveav/bali/wiki/Print-all-defined-rules)
 
 # Maintainers
 
