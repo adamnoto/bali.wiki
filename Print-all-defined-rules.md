@@ -70,15 +70,19 @@ Output:
       Admin, can all: true, cannot all: false
       --------------------------------------------------------------------------------
         1. Admin can do anything except if explicitly stated otherwise
-        2. Admin cannot delete My::Transaction
+        2. Admin cannot delete My::SecuredTransaction
 
       Finance, can all: false, cannot all: false
       --------------------------------------------------------------------------------
-        1. Finance can view My::Transaction
+        1. Finance can view My::SecuredTransaction
+
+      Others, can all: false, cannot all: false
+      --------------------------------------------------------------------------------
+        1. Others can view My::SecuredTransaction, with condition
 
 
 
 
 
-Printed at 26-09-2015 12:09PM +07:00
+Printed at 26-09-2015 12:58PM +07:00
 ```
