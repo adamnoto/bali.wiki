@@ -56,3 +56,20 @@ rules_for My::SecuredTransaction, inherits: My::Transaction
 However, if rules for `My::Transaction` is not yet defined, a `Bali::DslError` will be raised. Therefore, any class which rules will be inherited in other class should be defined first.
 
 When inheriting, all rules from its parent class will be inherited, or, become available in it. Shall specific rule is unwanted, one can override it by negating it with `cannot`, or `can`, or `cannot_all`, or `can_all` as deemed appropriate.
+
+## Resetting inherited rules
+
+If an inherited rules is inappropriate only for a limited number of subtarget, we can annul the inherited rules altogether by using `clear_rules`:
+
+```ruby
+Bali.map_rules do
+  rules_for My::SecuredTransaction, inherits: My::Transaction do
+    describe :general_user do
+      clear_rules
+      can :view
+    end
+  end
+end
+```
+
+Without `clear_rules`, `:general_user` is supposed to inherit `:view, :edit, :update, :ask`. But, this way, all those rules are cleared, and now, `general_user` can only `:view`.
