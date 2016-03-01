@@ -52,6 +52,7 @@ end
    - [Using subtarget instance, rather than symbol, for authorisation](https://github.com/saveav/bali/wiki/Using-subtarget-instance,-rather-than-symbol,-for-authorisation)
 3. [How if the user has more than one role?](https://github.com/saveav/bali/wiki/Subtarget-with-multiple-roles)
 4. [How to pretty-print all defined rules](https://github.com/saveav/bali/wiki/Print-all-defined-rules)
+5. [How to integrate with Rails](https://github.com/saveav/bali/wiki/How-to-integrate-Bali-with-Rails%3F)
 
 # Maintainers
 
