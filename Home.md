@@ -43,6 +43,7 @@ end
 
 1. [How to define rules?](https://github.com/saveav/bali/wiki/How-to-define-rules%3F)
    - [Rules with condition](https://github.com/saveav/bali/wiki/Defining-rule-with-if-unless-condition)
+   - [Defining rules for unloaded dynamic class and subtarget](https://github.com/saveav/bali/wiki/Defining-rules-for-unloaded-dynamic-class-and-subtarget)
    - [Defining rules for definite subtarget](https://github.com/saveav/bali/wiki/Defining-rules-for-definite-subtarget)
    - [Defining rules for any/wildcard subtargets](https://github.com/saveav/bali/wiki/Defining-rules-for-wildcard-any-subtarget)
    - [Inheriting rules from some other class](https://github.com/saveav/bali/wiki/Inheriting-rules)
